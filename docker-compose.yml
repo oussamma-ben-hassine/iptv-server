@@ -45,10 +45,10 @@ services:
       PORT: 3000
       APP_URL: ${APP_URL:-https://iptv.oussamma.tn}
       DATABASE_URL: postgresql://${POSTGRES_USER:-iptv_user}:${POSTGRES_PASSWORD:-iptv_secure_pass_2026}@postgres:5432/${POSTGRES_DB:-iptv_db}?schema=public
-      SSO_BASE_URL: ${SSO_BASE_URL:-https://sso-a.oussamma.tn}
-      SSO_CLIENT_ID: ${SSO_CLIENT_ID:-client_iptv_server}
-      SSO_CLIENT_SECRET: ${SSO_CLIENT_SECRET:-sec_iptv_platform_secret_2026}
-      SSO_REDIRECT_URI: ${SSO_REDIRECT_URI:-https://iptv.oussamma.tn/api/v1/auth/callback}
+      SSO_BASE_URL: ${SSO_BASE_URL:-https://oussamma.tn}
+      SSO_CLIENT_ID: ${SSO_CLIENT_ID:-oidc_4c872821d6f144f0}
+      SSO_CLIENT_SECRET: ${SSO_CLIENT_SECRET}
+      SSO_REDIRECT_URI: ${SSO_REDIRECT_URI:-https://iptv.oussamma.tn/callback}
       JWT_SECRET: ${JWT_SECRET:-iptv-server-super-secret-production-key-2026}
       INITIAL_ADMIN_EMAIL: ${INITIAL_ADMIN_EMAIL:-oussammabenhassine@gmail.com}
       MEDIAMTX_API_URL: http://mediamtx:9997

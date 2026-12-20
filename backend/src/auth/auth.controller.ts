@@ -78,7 +78,7 @@ export class AuthController {
   @ApiOperation({ summary: 'Déconnexion' })
   logout(@Res() res: Response) {
     res.clearCookie('iptv_session', { path: '/' });
-    const ssoLogout = `${process.env.SSO_BASE_URL || 'https://sso-a.oussamma.tn'}/oauth/logout?post_logout_redirect_uri=${encodeURIComponent(process.env.APP_URL || 'https://iptv.oussamma.tn')}`;
+    const ssoLogout = `${process.env.SSO_BASE_URL || 'https://oussamma.tn'}/oauth/logout?post_logout_redirect_uri=${encodeURIComponent(process.env.APP_URL || 'https://iptv.oussamma.tn')}`;
     return res.redirect(ssoLogout);
   }
 }

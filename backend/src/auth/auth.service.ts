@@ -7,10 +7,10 @@ import * as jwt from 'jsonwebtoken';
 @Injectable()
 export class AuthService {
   private readonly logger = new Logger(AuthService.name);
-  private readonly ssoBaseUrl = (process.env.SSO_BASE_URL || 'https://sso-a.oussamma.tn').replace(/\/$/, '');
-  private readonly clientId = process.env.SSO_CLIENT_ID || 'client_iptv_server';
-  private readonly clientSecret = process.env.SSO_CLIENT_SECRET || 'sec_iptv_platform_secret_2026';
-  private readonly redirectUri = process.env.SSO_REDIRECT_URI || 'https://iptv.oussamma.tn/auth/callback';
+  private readonly ssoBaseUrl = (process.env.SSO_BASE_URL || 'https://oussamma.tn').replace(/\/$/, '');
+  private readonly clientId = process.env.SSO_CLIENT_ID || 'oidc_4c872821d6f144f0';
+  private readonly clientSecret = process.env.SSO_CLIENT_SECRET || '';
+  private readonly redirectUri = process.env.SSO_REDIRECT_URI || 'https://iptv.oussamma.tn/callback';
   private readonly jwtSecret = process.env.JWT_SECRET || 'iptv-server-super-secret-production-key-2026';
   private readonly initialAdminEmail = process.env.INITIAL_ADMIN_EMAIL || 'oussammabenhassine@gmail.com';
 
